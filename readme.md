@@ -1,0 +1,1 @@
+![particle_simulation.gif](media/screenshots/particle_simulation.gif)
