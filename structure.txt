@@ -1,0 +1,12 @@
+### Main
+game.init(WindowSize, GameSize, limitFps, infiniteWorld)
+
+game.useGrid(cellSize);
+game.initParticles(Qtd, ParSize, maxSpeed)
+
+game.run()
+
+game.close();
+
+###Game
+

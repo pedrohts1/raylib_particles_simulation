@@ -1,0 +1,10 @@
+# Ignore CMake build artifacts and dependencies
+cmake-build-debug/
+cmake-build-release/
+
+# Ignore CLion settings (optional, but recommended)
+.idea/
+
+# Ignore executable files
+*.exe
+*.dll
